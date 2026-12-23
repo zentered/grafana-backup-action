@@ -21,6 +21,6 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
-      - run: npx semantic-release
+      - run: npx semantic-release@25.0.9
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
